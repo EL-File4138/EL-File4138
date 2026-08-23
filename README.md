@@ -6,9 +6,13 @@ Currently focusing on studying and balancing life, intends to become a competent
 
 Don't entrust the power of code to change the world, trust the power to change oneself.
 
-Member of [@ShugetsuSoft](https://github.com/ShugetsuSoft). Working on something but not committed enough to disclose it here, as of January 2026. The following are past record which is no longer true.
+Member of [@ShugetsuSoft](https://github.com/ShugetsuSoft). Personal work in progress (Code/Engineering Project):
 
-~~PM(Replica) of Psykura Tech. Working on **Development of Trinity, Lemon-qube** under the single-member team name of [@ShugetsuSoft](https://github.com/ShugetsuSoft), and some documentary/creative writing such as ACG cultural critique, media review, tech guide, novel and more.~~
+- ???: A revamped experience of assisted PKM. ~79k SLOC and counting... (Not publicized)
+- [Hydrangea](https://github.com/EL-File4138/Hydrangea): A simply explainable, specification-compliant, research/educational RISC-V IP core.
+- [Altair-Vega](https://github.com/EL-File4138/Altair-Vega): An opinionated take on file transfer.
+
+Also check out my other endeavour on SNS listed on my Blog About page.
 
 Other Chronicle outside GitHub:
 ![Wakapi Stat](https://stat.elfile4138.moe/api/activity/chart/EL_File4138.svg)
@@ -16,4 +20,3 @@ Other Chronicle outside GitHub:
 We *will* meet at a free place where there were no freedom.
 
 Contact: [Site](https://elfile4138.moe/); [E-mail](mailto:elfile4138@elfile4138.moe); 
-
