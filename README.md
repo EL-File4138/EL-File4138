@@ -8,9 +8,20 @@ Don't entrust the power of code to change the world, trust the power to change o
 
 Member of [@ShugetsuSoft](https://github.com/ShugetsuSoft). Personal work in progress (Code/Engineering Project):
 
-- ???: A revamped experience of assisted PKM. ~79k SLOC and counting... (Not publicized)
-- [Hydrangea](https://github.com/EL-File4138/Hydrangea): A simply explainable, specification-compliant, research/educational RISC-V IP core.
-- [Altair-Vega](https://github.com/EL-File4138/Altair-Vega): An opinionated take on file transfer.
+- Major Undertaking:
+    - ???: A revamped experience of assisted PKM. ~79k SLOC and counting... (Not publicized)
+    - [Hydrangea](https://github.com/EL-File4138/Hydrangea): A simply explainable, specification-compliant, research/educational RISC-V IP core.
+- Experimental:
+    - OrbisTertius: A LLM-native editorial studio for collaborative creative writing with human strongly in the loop. (Not publicized)
+    - Bakuryo: A local interview companion that explores the frontier of LLM latency on audiovisual stream ingestion.
+- Minor Undertaking:
+    - [Altair-Vega](https://github.com/EL-File4138/Altair-Vega): An opinionated take on file transfer.
+    - [SubViewer](https://github.com/EL-File4138/SubViewer): An offline Android subtitle companion for cinema screenings.
+    - [Calendrier](https://github.com/EL-File4138/Calendrier): Yet another academic calendar solution.
+- One-off effort:
+    - [acpi-thinkbook-21j8](https://github.com/EL-File4138/acpi-thinkbook-21j8): Out-of-tree thermal management support driver/daemon/userspace controller for Thinkbook 21J8 on Linux.
+    - [deadbeef-listenbrainz](https://github.com/EL-File4138/deadbeef-listenbrainz): A DeaDBeeF plugin for scrobbling to ListenBrainz-compatible servers.
+    - [hexo-palette-cover](https://github.com/EL-File4138/hexo-palette-cover): Plugin to produce deterministic generated SVG covers for Hexo blogs using `hexo-theme-fluid`.
 
 Also check out my other endeavour on SNS listed on my Blog About page.
 
