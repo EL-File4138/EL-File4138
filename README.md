@@ -13,7 +13,7 @@ Member of [@ShugetsuSoft](https://github.com/ShugetsuSoft). Personal work in pro
     - [Hydrangea](https://github.com/EL-File4138/Hydrangea): A simply explainable, specification-compliant, research/educational RISC-V IP core.
 - Experimental:
     - OrbisTertius: A LLM-native editorial studio for collaborative creative writing with human strongly in the loop. (Not publicized)
-    - Bakuryo: A local interview companion that explores the frontier of LLM latency on audiovisual stream ingestion.
+    - Bakuryo: A local interview companion that explores the frontier of LLM latency on audiovisual stream ingestion. (Not publicized)
 - Minor Undertaking:
     - [Altair-Vega](https://github.com/EL-File4138/Altair-Vega): An opinionated take on file transfer.
     - [SubViewer](https://github.com/EL-File4138/SubViewer): An offline Android subtitle companion for cinema screenings.
